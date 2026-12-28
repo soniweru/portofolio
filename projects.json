@@ -1,0 +1,38 @@
+[
+  {
+    "id": "inovasi-pembelajaran-kka",
+    "title": "Inovasi Pembelajaran Koding dan AI",
+    "description": "Gagasan media dan aktivitas belajar untuk membantu siswa memahami konsep Koding dan Kecerdasan Artifisial secara kontekstual.",
+    "category": "edukasi",
+    "categoryLabel": "Edukasi",
+    "tags": ["Koding", "AI", "Pembelajaran"],
+    "status": "Direncanakan",
+    "icon": "⌘",
+    "detailUrl": "",
+    "repoUrl": ""
+  },
+  {
+    "id": "media-pembelajaran-digital",
+    "title": "Media Pembelajaran Digital",
+    "description": "Konsep media belajar digital yang interaktif, mudah diakses, dan dapat dikembangkan sesuai kebutuhan kelas.",
+    "category": "website",
+    "categoryLabel": "Website",
+    "tags": ["Media Digital", "Interaktif", "Edukasi"],
+    "status": "Direncanakan",
+    "icon": "▣",
+    "detailUrl": "",
+    "repoUrl": ""
+  },
+  {
+    "id": "program-teknologi-pendidikan",
+    "title": "Proyek Teknologi Pendidikan",
+    "description": "Eksplorasi program dan aplikasi sederhana untuk mendukung kegiatan pendidikan dan kebutuhan digital.",
+    "category": "aplikasi",
+    "categoryLabel": "Aplikasi",
+    "tags": ["Web App", "Teknologi", "Pendidikan"],
+    "status": "Direncanakan",
+    "icon": "✳",
+    "detailUrl": "",
+    "repoUrl": ""
+  }
+]
